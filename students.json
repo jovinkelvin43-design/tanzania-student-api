@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Kelvin Jovin",
+    "school": "Chidya Secondary",
+    "city": "Mtwara",
+    "combo": "PMC"
+  },
+  {
+    "id": 3,
+    "name": "Shadya Abdallah",
+    "school": "Mabwe Tumaini Girls",
+    "city": "Dar es Salaam",
+    "combo": "PCM"
+  },
+  {
+    "id": 4,
+    "name": "Brillianthon Kelvin ",
+    "school": "Azania Boys ",
+    "city": "Dar es Salaam ",
+    "combo": "HGK"
+  }
+]
